@@ -6,13 +6,19 @@ function setMenu(open) {
   nav.classList.toggle('show', open);
   overlay.classList.toggle('show', open);
 }
-document.querySelector('.open-menu').addEventListener('click', () => setMenu(true));
-document.querySelector('.close-menu').addEventListener('click', () => setMenu(false));
+const openBtn = document.querySelector('.open-menu');
+const closeBtn = document.querySelector('.close-menu');
+const onKey = (fn) => (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } };
+openBtn.addEventListener('click', () => setMenu(true));
+openBtn.addEventListener('keydown', onKey(() => setMenu(true)));
+closeBtn.addEventListener('click', () => setMenu(false));
+closeBtn.addEventListener('keydown', onKey(() => setMenu(false)));
 overlay.addEventListener('click', () => setMenu(false));
 
 function setDropdown(btn, open) {
   const list = btn.nextElementSibling;
   list.classList.toggle('open', open);
+  btn.classList.toggle('link-open', open);
   btn.setAttribute('aria-expanded', open);
   btn.querySelector('.arrow').src = `./assets/images/icon-arrow-${open ? 'up' : 'down'}.svg`;
 }

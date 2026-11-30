@@ -8,8 +8,9 @@ img{max-width:100%}
 
 header{display:flex;align-items:center;justify-content:space-between;padding:20px 16px;position:relative}
 .logo{height:26px;width:auto}
-.open-menu,.close-menu{display:block}
-.close-menu{margin:0 0 40px auto}
+.open-menu,.close-menu{display:block;cursor:pointer}
+.open-menu{width:32px;height:18px}
+.close-menu{width:26px;height:26px;margin:0 0 40px auto}
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;z-index:10}
 .overlay.show{opacity:1;visibility:visible}
 

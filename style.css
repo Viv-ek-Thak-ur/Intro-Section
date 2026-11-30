@@ -11,10 +11,10 @@ header{display:flex;align-items:center;justify-content:space-between;padding:20p
 .open-menu,.close-menu{display:block;cursor:pointer}
 .open-menu{width:32px;height:18px}
 .close-menu{width:26px;height:26px;margin:0 0 40px auto}
-.overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;z-index:10}
+.overlay{position:fixed;inset:0 65% 0 0;background:rgba(0,0,0,.75);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;z-index:10}
 .overlay.show{opacity:1;visibility:visible}
 
-nav{position:fixed;top:0;right:0;height:100%;width:65%;max-width:300px;background:var(--almost-white);padding:20px 16px;z-index:20;overflow-y:auto;opacity:0;visibility:hidden;transform:translateX(100%);transition:transform .3s,opacity .3s,visibility .3s}
+nav{position:fixed;top:0;right:0;height:100%;width:65%;background:var(--almost-white);padding:20px 16px;z-index:20;overflow-y:auto;opacity:0;visibility:hidden;transform:translateX(100%);transition:transform .3s,opacity .3s,visibility .3s}
 nav.show{opacity:1;visibility:visible;transform:none}
 .nav-list{display:flex;flex-direction:column;gap:20px}
 .nav-link{display:inline-flex;align-items:center;gap:12px;font-weight:500;transition:color .2s}
